@@ -132,9 +132,9 @@ E-commerce sales data analysis/
     notebook.ipynb
   outputs/
     charts/
-    dashboard/
+    dashboards/
   reports/
-    final report.ipynb
+    report.ipynb
   README.md  
 ```
 
