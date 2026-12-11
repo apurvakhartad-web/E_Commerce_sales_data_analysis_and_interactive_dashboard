@@ -110,6 +110,7 @@ The project includes visual analysis of:
 - Monthly revenue and profit performance.
 
 An interactive dashboard enables analysis across customer segments.
+!(E_Commerce_sales_data_analysis_and_interactive_dashboard/blob/main/outputs/dashboards/dashboard.png)
 
 ## 8. Tools and Technologies
 
